@@ -176,7 +176,7 @@ push_images() {
     
     # 登录Docker Hub
     print_info "登录Docker Hub..."
-    echo "dckr_pat_ouuBTFnKmjHF7FsZoBlnF6XOdMs" | docker login -u bikeread2008 --password-stdin
+    echo "111" | docker login -u bikeread2008 --password-stdin
     
     # 推送后端镜像
     print_info "推送后端镜像..."

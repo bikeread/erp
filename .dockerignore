@@ -1,0 +1,67 @@
+# Git相关
+.git
+.gitignore
+.github
+
+# 文档
+README.md
+DOCKER_DEPLOYMENT.md
+docs/
+
+# 开发工具
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 日志和临时文件
+*.log
+logs/
+tmp/
+temp/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Docker相关
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# 环境配置
+.env
+.env.*
+docker.env
+
+# 备份文件
+backup/
+*.sql
+*.dump
+
+# 构建产物（会在容器内重新构建）
+target/
+dist/
+build/
+node_modules/
+.npm/
+.yarn/
+
+# IDE和编辑器文件
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+
+# 测试和覆盖率报告
+coverage/
+test-results/
+*.test
+*.spec
+
+# 其他不需要的文件
+*.bak
+*.tmp
+*.cache 
